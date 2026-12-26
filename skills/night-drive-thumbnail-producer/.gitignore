@@ -1,0 +1,8 @@
+assets/*
+!assets/icon.svg
+*.webp
+*.png
+*.jpg
+*.jpeg
+__pycache__/
+*.pyc

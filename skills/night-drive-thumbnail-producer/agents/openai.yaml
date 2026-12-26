@@ -1,0 +1,14 @@
+interface:
+  display_name: Night Drive Thumbnail Producer
+  short_description: Write ChatGPT Images prompts from channel references
+  default_prompt: Use $night-drive-thumbnail-producer to draft a 16:9 thumbnail prompt
+    using my channel references.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

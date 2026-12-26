@@ -34,3 +34,7 @@ Setiap agen juga dapat mengikuti alur lengkap secara mandiri. Kompatibilitas hos
 - [Kie.ai Music API](https://docs.kie.ai/suno-api/generate-music)
 - [Kie.ai MCP](https://kie.ai/cli)
 - [Channel](https://www.youtube.com/@melodic-techno-night-drive)
+
+## Thumbnail video
+
+Gunakan [Night Drive Thumbnail Producer](skills/night-drive-thumbnail-producer/README.md) untuk membuat prompt thumbnail dari tema mix. [Panduan penggunaan](skills/night-drive-thumbnail-producer/GUIDE.md) mencakup tiga preset, contoh MIDNIGHT FREQUENCY dan pemeriksaan visual.

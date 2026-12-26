@@ -1,0 +1,11 @@
+Edit the attached channel master 1sb.webp as a single photorealistic YouTube thumbnail. Match its full 16:9 crop. Use a 1280 × 720 coordinate grid.
+Keep the exact driver's eye view, car interior, centered steering wheel, black sleeves, two natural hands gripping the wheel, digital 0 km/h, upper-right rearview mirror and left pillar. Preserve lens perspective and dashboard scale.
+Change the exterior only as follows. Cold industrial freeway, overhead bridge, sparse blue-white lamps, empty lanes.
+Preserve the master's night exposure, fine raindrops on glass, wet asphalt and lane reflections, cool shadows and dark upper left. Keep the road converging near (690,345). Match mirror reflections to the new exterior.
+Replace all original overlay copy. Render exactly these three left-aligned lines at x=55.
+Use the master's upright ultra-bold condensed uppercase lettering. Keep both headline rows at approximately 75px visible cap height. Fit the wider row within 635px, scaling both equally if required.
+Line 1 at y=41, warm white #EBE8E0: "MIDNIGHT"
+Line 2 at y=136, cyan #07C6ED: "FREQUENCY"
+Subtitle at y=246, 24px tall, widely tracked white #F2F5F9: "DARK MELODIC TECHNO"
+Do not render quotation marks, labels, extra text or outlines.
+No added badges, watermark, timestamp, collage or YouTube interface. Leave the lower-right corner clear.
