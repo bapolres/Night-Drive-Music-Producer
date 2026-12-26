@@ -1,0 +1,14 @@
+interface:
+  display_name: Night Drive Music Producer
+  short_description: Draft original melodic techno songs for Suno v6.1
+  default_prompt: Use $night-drive-music-producer to draft a vocal melodic techno
+    track for a night drive mix.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

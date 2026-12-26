@@ -1,0 +1,12 @@
+{
+  "title":"Paper Ticket",
+  "preset":"rainy-night",
+  "theme":"Returning alone on the last ferry",
+  "hook":"One fare home",
+  "voice":"Close, unforced female alto. Leave air between lines, double only the last hook.",
+  "arrangement":"16-bar drum intro, sparse verse, bass-led lift, half-lit breakdown, final refrain, 16-bar percussion outro.",
+  "lyrics":"[Instrumental Intro]\n\n[Verse]\nThe man behind the glass\nStill tears the stub for two\nI slide one ticket back\nHe knows what not to do\n\n[Hook]\nOne fare home\nLeave the other seat alone\nOne fare home\n\n[Instrumental Break]\n\n[Verse]\nA gull above the rail\nKeeps pace until we turn\nI fold the little square\nAlong the words return\n\n[Hook]\nOne fare home\nLeave the other seat alone\nOne fare home\n\n[Instrumental Outro]",
+  "negative_tags":"festival drops, shouted ad-libs, brittle hats, abrupt ending",
+  "duration":300,
+  "max_mode":false
+}

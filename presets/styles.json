@@ -1,0 +1,7 @@
+{
+  "dark-melodic": {"bpm":125,"key":"F# minor","sound":"Dark melodic techno. Tight kick, rolling sub, muted metallic ostinato. Open the filter in small steps and pull the lead back under the voice."},
+  "emotional-progressive": {"bpm":123,"key":"D minor","sound":"Progressive house with melodic techno pulse. Warm syncopated bass, suspended pads and a fragile pluck. Let the pad resolve after the last syllable."},
+  "hypnotic-underground": {"bpm":126,"key":"A minor","sound":"Hypnotic underground techno. Dry kick, soft shuffled hats, restrained bass and a rotating three-note synth figure. Vary accents across long phrases."},
+  "rainy-night": {"bpm":122,"key":"E minor","sound":"Atmospheric melodic techno. Rounded kick, soft sub pulses, glassy delayed keys and brushed hats. Leave a beat of silence before the refrain."},
+  "cinematic-highway": {"bpm":124,"key":"B minor","sound":"Cinematic melodic techno. Firm low pulse, widening analog arpeggios and distant bowed textures. Build scale through harmony while keeping the kick stable."}
+}
