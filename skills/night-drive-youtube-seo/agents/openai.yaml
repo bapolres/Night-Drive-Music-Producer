@@ -1,0 +1,14 @@
+interface:
+  display_name: Night Drive YouTube SEO
+  short_description: Draft and check YouTube metadata for night drive mixes
+  default_prompt: Use $night-drive-youtube-seo to write and validate YouTube metadata
+    for my next mix.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
