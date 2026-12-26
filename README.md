@@ -38,3 +38,7 @@ Setiap agen juga dapat mengikuti alur lengkap secara mandiri. Kompatibilitas hos
 ## Thumbnail video
 
 Gunakan [Night Drive Thumbnail Producer](skills/night-drive-thumbnail-producer/README.md) untuk membuat prompt thumbnail dari tema mix. [Panduan penggunaan](skills/night-drive-thumbnail-producer/GUIDE.md) mencakup tiga preset, contoh MIDNIGHT FREQUENCY dan pemeriksaan visual.
+
+## Visual video
+
+[Night Drive Visual Video Producer](skills/night-drive-visual-video-producer/README.md) menyediakan [10 adegan untuk Google Vids dan Muse Video 2](skills/night-drive-visual-video-producer/examples/midnight-frequency.md), panduan retensi, serta skrip untuk memeriksa sambungan loop dan spesifikasi Full HD.

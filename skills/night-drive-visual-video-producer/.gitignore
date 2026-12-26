@@ -1,0 +1,10 @@
+*.mp4
+*.mov
+*.webm
+*.png
+*.jpg
+*.jpeg
+*.webp
+/preview-vids.md
+/full-hd-vids.md
+/muse.md
