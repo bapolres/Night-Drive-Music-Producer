@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Two Beacons",
+    "cue": "Dua nada pembuka",
+    "view": "driver",
+    "opening": "Driver POV. Two cobalt lamps sit side by side just above center on a wet industrial flyover. A black wheel, steady hands in dark sleeves and a small upper-right mirror frame the bottom and edge.",
+    "rig": "28 mm at eye level, fixed to a car rolling straight at night. Fine rain beads catch white edge light. Keep the dash unlit.",
+    "first": "Hold both lamps clear in the dark gap between spans.",
+    "action": "Glide beneath one span. Two separate pools of blue skim across wet asphalt and run under the hood in sequence.",
+    "join": "An equally spaced span places its lamp pair back at the original height and spacing. Maintain speed across the join.",
+    "check": "Lampu biru sejajar saat masuk dan keluar. Tangan serta laju stabil."
+  },
+  {
+    "name": "Axle",
+    "cue": "Ketukan bas masuk",
+    "view": "wheel",
+    "opening": "Exterior wheel detail. A spinning graphite alloy rim fills the left half, bright spray trailing right against a midnight blue steel fence.",
+    "rig": "50 mm tracking rig at axle height, square to the side panel. Stay parallel. A raking white work light picks out the tire tread.",
+    "first": "An out-of-focus black fence post wipes left to right past the lens.",
+    "action": "Track the rolling wheel as it cuts one shallow puddle. Water fans backwards from the contact patch. Fence mesh streaks by faster than distant lights.",
+    "join": "The next broad post covers the lens in the same direction. Join inside the dark wipe while the wheel keeps turning.",
+    "check": "Ban menyentuh aspal. Potong di balik tiang gelap yang bergerak searah."
+  },
+  {
+    "name": "Low Hum",
+    "cue": "Ruang setelah vokal",
+    "view": "detail",
+    "opening": "Extreme close-up through the round grille of a worn metal desk fan. Three dark blades turn inside fine concentric silver rings. Blue night rain is soft bokeh beyond.",
+    "rig": "100 mm macro on a locked tripod, shallow focus on the wire guard. Cool window light from frame left outlines each ring.",
+    "first": "Show one blade vertically behind the sharp center hub.",
+    "action": "Blades turn slowly clockwise at a steady rate. A soft alternating shadow crosses the brushed aluminum housing.",
+    "join": "Keep the motor running. Catch the next blade at twelve o'clock with the same shadow angle and motion blur.",
+    "check": "Kisi tajam dan diam. Sambung saat satu bilah kembali tegak."
+  },
+  {
+    "name": "Tape Return",
+    "cue": "Sinkop pendek",
+    "view": "overhead-detail",
+    "opening": "Top-down insert of two open silver tape reels in a dark radio booth, twin circles cut by one diagonal ribbon of brown tape.",
+    "rig": "60 mm straight down over a stationary deck. A narrow cyan strip grazes the brushed edges. Deep black felt fills the corners.",
+    "first": "Begin with a pale splice crossing the left guide.",
+    "action": "The hubs rotate smoothly. Taut tape carries the splice diagonally across the heads and out to the right. Hold framing and exposure steady.",
+    "join": "A second equally spaced splice reaches the left guide. Align the guide and turning hub holes at the seam.",
+    "check": "Pita tegang mengikuti roda. Samakan posisi sambungan pucat di pemandu kiri."
+  },
+  {
+    "name": "Orbit",
+    "cue": "Melodi mulai melebar",
+    "view": "aerial",
+    "opening": "Vertical aerial wide shot. An isolated circular road draws a complete silver ring on black dockland concrete at night. A tiny graphite coupe is the only moving object.",
+    "rig": "24 mm drone hovering at 90 degrees down, horizon outside frame. Cold blue port lights leave soft pools after rain.",
+    "first": "The coupe starts at the top of the ring heading right.",
+    "action": "Follow its progress with a stationary view as it travels clockwise around the empty circle. Two soft headlight beams sweep across the curb.",
+    "join": "Complete one lap in ten seconds. The coupe reaches twelve o'clock tangent to the lane at the original speed.",
+    "check": "Lingkaran utuh. Mobil kembali ke puncak searah jarum jam dengan laju tetap."
+  },
+  {
+    "name": "Afterglow",
+    "cue": "Satu aksen hangat",
+    "view": "mirror",
+    "opening": "A black exterior wing mirror nearly fills the right two thirds. Its glass holds a receding amber guardrail against a blue-black harbor. The door skin occupies the left edge.",
+    "rig": "85 mm fixed outside the front side window, aimed backwards. Focus on the reflected rail, with the wet mirror housing slightly soft.",
+    "first": "Open on a cool unlit section of rail sliding away.",
+    "action": "Three small amber reflectors stream into the distance one after another, shrinking inside the glass. The door and mirror casing stay rigid.",
+    "join": "The final glint recedes. Meet another unlit blue stretch with the same rail angle, brightness and drift.",
+    "check": "Hanya pantulan yang menjauh. Bingkai spion tetap kaku dan gelap di kedua ujung."
+  },
+  {
+    "name": "Tension",
+    "cue": "Bas menanjak",
+    "view": "upward",
+    "opening": "Worm's-eye architectural wide shot looking almost vertically up. Taut stay cables cut a dark cobalt sky into a white fan above a concrete pylon. Only cables, concrete and sky fill the view.",
+    "rig": "18 mm low dolly on the outside maintenance walkway. Slide right at a constant pace. Cool uplights rake the steel from below.",
+    "first": "Clear a near black girder sliding left across the lens.",
+    "action": "Move laterally under a row of stays. Near anchor plates pass fast along the bottom while the distant cable apex barely moves.",
+    "join": "A second matching girder masks the view moving left. Cut during full occlusion without slowing.",
+    "check": "Tiang menutup layar ke kiri. Pangkal kabel menempel dan puncak stabil."
+  },
+  {
+    "name": "Far Bank",
+    "cue": "Nada tinggi terbuka",
+    "view": "panorama",
+    "opening": "Wide view across a black river at midnight. Two blue lights on a far factory tower cast long vertical reflections through silver ripples. Low roofs form a thin horizon.",
+    "rig": "Locked riverside tripod at water level. One very slow optical zoom out from 70 to 40 mm, fixed center and perspective. A dark barge crosses close to shore.",
+    "first": "Start behind a full-frame dark hull moving right. Its trailing edge reveals the paired lights.",
+    "action": "Widen smoothly to reveal the full waterfront through the gap between two barges. Keep the two reflections directly beneath their sources.",
+    "join": "A following hull moving right fills the frame. Hide the focal length reset inside the dark moving hull at the edit.",
+    "check": "Zoom hanya melebar. Samakan gerak lambung ke kanan saat layar tertutup."
+  },
+  {
+    "name": "Empty Booth",
+    "cue": "Ekor vokal",
+    "view": "room",
+    "opening": "Medium side view of an empty radio booth. A hanging broadcast microphone is a black silhouette on the left against one tall rainy blue window. An empty chair sits low on the right.",
+    "rig": "35 mm slow straight dolly back from desk height. Moonlight grazes the grille. The microphone shrinks faster than the window behind it.",
+    "first": "An opaque black sound curtain drifts aside to reveal the microphone.",
+    "action": "Pull back gently past the chair. A single rivulet catches light down the far window as the empty room opens up.",
+    "join": "The loose curtain swings back across the lens. Conceal the position reset in full black cloth with no visible texture.",
+    "check": "Mikrofon mengecil lebih cepat daripada jendela. Kain memenuhi layar saat potong."
+  },
+  {
+    "name": "Quiet Surface",
+    "cue": "Akor penutup",
+    "view": "reflection",
+    "opening": "Ground-level close-up of a shallow puddle on rough asphalt under a loading dock. Only two reflected blue lamps glow side by side a little above center in dark water.",
+    "rig": "105 mm telephoto, locked low at a grazing angle. Pin focus on the reflected pair. The shaded dock shelters the pool from rain.",
+    "first": "Hold on two still blue spots with a narrow gap between them.",
+    "action": "One drop from a drainpipe strikes between the spots. Concentric waves bend both reflections, widen and lose energy naturally.",
+    "join": "The water settles into the original pair. Cut on calm water or match their position to the real lights of the opening shot.",
+    "check": "Air diam kembali. Dua pantulan sejajar dengan lampu pembuka."
+  }
+]

@@ -8,7 +8,8 @@ import sys
 import tempfile
 import unittest
 from check import check
-from plan import pack
+from plan import pack, validate, DEFAULT
+import json
 
 
 class VideoTests(unittest.TestCase):
@@ -26,8 +27,22 @@ class VideoTests(unittest.TestCase):
             shots = self.render(engine)
             self.assertEqual(len(shots), 10)
             for shot in shots:
-                for marker in ("0–4s:", "4–8s:", "8–10s:", "bridge must still be AHEAD"):
+                for marker in ("0–2s:", "2–8s:", "8–10s:"):
                     self.assertEqual(shot.count(marker), 1)
+
+    def test_direction(self):
+        rows=validate(json.loads(DEFAULT.read_text()))
+        self.assertEqual(len(set(r["view"] for r in rows)),10)
+        for k,v in [("join", rows[0]["join"]), ("view","driver"),
+                    ("opening","Use supplied image"), ("rig","missing lens")]:
+            with self.subTest(k=k), self.assertRaises(ValueError):
+                validate([rows[0], dict(rows[1], **{k:v}), *rows[2:]])
+        with self.assertRaises(ValueError):
+            validate(rows[:9])
+        with self.assertRaises(ValueError):
+            validate(rows+[dict(rows[0],view="wide",name="copy",opening="new opening")])
+        with self.assertRaisesRegex(ValueError,"near-duplicate"):
+            validate(rows+[dict(rows[1],name="new",**{k:rows[1][k]+" Again." for k in ("opening","join","action")})])
 
     def test_resolution(self):
         for size in ("720p", "1080p"):

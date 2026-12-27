@@ -1,40 +1,37 @@
-# Night Drive Visual Video Producer
+# Night Drive Visual Video Producer · v2
 
-Susun sepuluh adegan untuk satu putaran 100 detik. Setiap adegan memiliki prompt untuk Google Vids dan Muse Video 2. Semua adegan memakai perspektif pengemudi yang sama. Skrip berjalan lokal dan tidak memakai kuota generator.
+Susun MV dari teks dengan sepuluh sudut berbeda. Satu palet biru dan motif cahaya menjaga identitas kanal. Hanya satu adegan memakai kamera pengemudi. Setiap take berdurasi 10 detik dengan target 16:9 Full HD.
 
-[Panduan produksi dan retensi](references/guide.md) · [20 prompt siap salin](examples/midnight-frequency.md) · [Instruksi agen](SKILL.md)
+## Cara cepat
 
-## Mulai cepat
+1. Buka [contoh Midnight Frequency](examples/midnight-frequency.md). Pilih blok Google Vids atau Muse Video 2 sesuai generator. Untuk agen, buka [SKILL.md](SKILL.md) dan berikan cerita, mood serta cue musik.
+2. Di [vids.new](https://vids.new) pilih Generate video atau pilih mode text-to-video di Muse. Mulai generasi baru tanpa media, frame awal, referensi, atau perpanjangan klip. Tempel satu blok teks saja. Atur 10 detik, 16:9, 1080p jika tersedia. Periksa opsi aktual dan kuota. Jika durasi berbeda, sesuaikan pembagian waktu sebelum membuat klip.
+3. Bandingkan 01, 03 dan 05 terlebih dahulu. Kemudi, kipas dan bundaran dari atas harus langsung dapat dibedakan. Tinjau hasil sebelum melanjutkan. Bisukan trek generator dan gunakan musik terpisah saat menyunting.
+4. Baca [panduan lensa, cahaya dan loop](references/guide.md). Titik sambung adalah target yang memerlukan verifikasi setelah render.
 
-1. Masuk ke folder ini dari root repo dengan `cd skills/night-drive-visual-video-producer`. Gunakan Python 3.9+ dan terminal UTF-8. Di Windows, ganti `python3` dengan `py -3` bila diperlukan.
-2. Siapkan satu PNG/JPG landscape tanpa teks dari [thumbnail channel](../night-drive-thumbnail-producer/README.md). Gunakan aset privat Anda sendiri. Jangan masukkan file gambar, lagu atau hasil render privat ke repo publik.
-3. Pilih satu perintah berikut. Perintah pertama cocok untuk uji Cold Start 720p. Di PowerShell lama gunakan terminal UTF-8 atau baca hasil langsung tanpa pengalihan ke file.
+## Episode khusus
 
-```sh
-python3 -X utf8 scripts/plan.py --engine vids --vids-resolution 720p > preview-vids.md
-python3 -X utf8 scripts/plan.py --engine vids > full-hd-vids.md
-python3 -X utf8 scripts/plan.py --engine muse > muse.md
-```
+Salin [shots.json](references/shots.json) sebagai episode.json. Susun ulang objek dan peristiwa mengikuti musik. Setiap objek berisi name, cue, view, opening, rig, first, action, join dan check. Gunakan view driver hanya untuk POV pengemudi. Tulis panjang fokus dalam mm pada rig. Gunakan bahasa Inggris untuk lima bidang prompt dari opening hingga join.
 
-4. Di [Google Vids](https://vids.new/), lampirkan master sebagai Ingredients, pilih Landscape, satu variasi dan 10 detik. Samakan resolusi di antarmuka dengan prompt. Salin blok adegan 01 saja, lalu pilih Generate dan Insert. Untuk Muse, gunakan blok Muse dengan gambar yang sama. Periksa resolusi unduhan sebelum menyebut hasil sebagai Full HD.
-5. Uji sambungan sebelum memakai kuota untuk sembilan adegan berikutnya. Prompt hanya memberikan arahan visual. Periksa gerak pada hasil render yang sesungguhnya.
+Jalankan dari folder ini dengan Python 3. Perintah pertama menghasilkan contoh bawaan. Perintah kedua memakai data episode Anda.
 
-## Memeriksa sambungan
-
-Pasang FFmpeg dengan libx264 dan ffprobe di PATH. Masukan harus berdurasi 10 detik, 24 fps, 720p atau 1080p. Gunakan nama berkas keluaran baru.
-
-```sh
-python3 scripts/seam.py clip01.mp4 -o ulang01.mp4
-python3 scripts/seam.py clip10.mp4 clip01.mp4 -o akhir-ke-awal.mp4
+~~~bash
+python3 scripts/plan.py --engine vids
+python3 scripts/plan.py --shots episode.json --engine both --json > prompts.json
+python3 scripts/plan.py --engine vids --vids-resolution 720p
 python3 -B scripts/test_video.py -v
-```
+~~~
 
-Pratinjau 720p berdurasi enam detik memperlihatkan sambungan pada detik 1, 3 dan 5. Perhatikan jembatan, posisi lampu dan marka jalan. Jika ketiganya meloncat, revisi adegan sebelum menyusun mix. Lihat [panduan](references/guide.md) untuk validasi akhir sepuluh berkas 1080p dengan check.py.
+Validator menolak kurang dari 10 shot, kurang dari 8 kategori pandang, pengulangan POV pengemudi, instruksi gambar yang dikenali dan sejumlah duplikasi. Ambang Jaccard 0,60 untuk kosakata dua prompt adalah pengingat editorial. Periksa keluaran visual secara terpisah.
 
-## Penggunaan dengan agen
+## Setelah render
 
-Arahkan agen ke SKILL.md beserta references dan scripts. Jika agen hanya menerima teks, gunakan contoh prompt siap salin. Sertakan judul, preset dari [brief musik](../../templates/brief.json), dan penanda waktu musik jika ada.
+Gunakan FFmpeg dan ffprobe untuk uji media pada salinan master 24 fps yang sudah sesuai durasi. Urutkan nama klip dengan dua digit.
 
-> Buat 10 adegan untuk Midnight Frequency dengan preset industrial. Gunakan Google Vids 720p untuk tes pertama. Pertahankan posisi kabin dan sisakan dua detik untuk kembali ke komposisi pembuka. Tampilkan prompt saja.
+~~~bash
+python3 scripts/check.py master/*.mp4
+python3 scripts/seam.py master/01.mp4 -o loop01.mp4
+python3 scripts/seam.py master/10.mp4 master/01.mp4 -o last-first.mp4
+~~~
 
-Pengujian otomatis memakai klip sintetis. Hasilnya memverifikasi urutan frame pratinjau dan pengaturan teknis. Kelancaran gerakan tetap memerlukan penilaian visual.
+Skrip menyusun prompt dan membantu pemeriksaan lokal. Tidak ada panggilan generator, pemakaian kredit, penjadwalan atau unggahan otomatis.

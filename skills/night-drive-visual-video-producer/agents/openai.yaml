@@ -1,8 +1,8 @@
 interface:
   display_name: Night Drive Visual Video Producer
-  short_description: Plan ten looping road shots for Muse and Google Vids
-  default_prompt: Use $night-drive-visual-video-producer to prepare ten seamless 10-second
-    night drive shots for Google Vids and Muse Video 2.
+  short_description: Direct distinct text-to-video takes for Vids and Muse
+  default_prompt: Use $night-drive-visual-video-producer to direct ten distinct 10-second
+    text-only night drive shots for Google Vids and Muse Video 2.
   icon_small: assets/icon.svg
   icon_large: assets/icon.svg
 policy:

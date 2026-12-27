@@ -41,7 +41,7 @@ Gunakan [Night Drive Thumbnail Producer](skills/night-drive-thumbnail-producer/R
 
 ## Visual video
 
-[Night Drive Visual Video Producer](skills/night-drive-visual-video-producer/README.md) menyediakan [10 adegan untuk Google Vids dan Muse Video 2](skills/night-drive-visual-video-producer/examples/midnight-frequency.md), panduan retensi, serta skrip untuk memeriksa sambungan loop dan spesifikasi Full HD.
+[Night Drive Visual Video Producer v2](skills/night-drive-visual-video-producer/README.md) menyusun [10 take text-to-video untuk Google Vids dan Muse Video 2](skills/night-drive-visual-video-producer/examples/midnight-frequency.md) dengan sudut kamera berbeda, satu POV pengemudi, cue musik, arahan lensa dan cahaya, serta pemeriksaan variasi dan loop. Setiap prompt berdiri sendiri tanpa gambar awal.
 
 ## YouTube SEO & Metadata
 
